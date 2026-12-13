@@ -1,0 +1,25 @@
+# Whitelist: this folder also holds working notes, old design iterations and an abandoned project.
+# Only the files below are published.
+/*
+!/.gitignore
+!/README.md
+!/images/
+
+!/ago_funnel/
+/ago_funnel/*
+!/ago_funnel/quick_pour_funnel_v6.scad
+!/ago_funnel/funnel_v6.3mf
+!/ago_funnel/funnel_v6.stl
+!/ago_funnel/pad_jig_2mm.3mf
+!/ago_funnel/pad_jig_2mm.stl
+!/ago_funnel/tools/
+/ago_funnel/tools/*
+!/ago_funnel/tools/catch_check.py
+!/ago_funnel/tools/build3mf.py
+
+!/bottle_funnel/
+/bottle_funnel/*
+!/bottle_funnel/bottle_funnel.scad
+!/bottle_funnel/bottle_funnel.stl
+!/bottle_funnel/bottle_funnel.3mf
+!/bottle_funnel/README.md
